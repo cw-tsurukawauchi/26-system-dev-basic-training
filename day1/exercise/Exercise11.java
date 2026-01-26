@@ -5,7 +5,7 @@ public class Exercise11 {
       Scanner scanner = new Scanner(System.in);
 
       System.out.print("正の整数を入力してください: ");
-      int month = scanner.nextInt();
+      int number = scanner.nextInt();
 
       // TODO: ここにコードを書きます
 

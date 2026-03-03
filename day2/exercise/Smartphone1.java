@@ -1,3 +1,6 @@
 class Smartphone1 {
-    // TODO: ここにコードを書きます
+    String maker; //メーカー
+    String model; //モデル
+    int battery; //充電
+    boolean isPowerOn; //電源がonかoffか
 }

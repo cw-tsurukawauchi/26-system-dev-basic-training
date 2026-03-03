@@ -1,5 +1,7 @@
 public class Exercise1 {
   public static void main(String[] args) {
-    // TODO: ここにコードを書きます
+    int height = 4;
+    int width = 6;
+    System.out.println("長方形の面積："+(height * width));
   }
 }

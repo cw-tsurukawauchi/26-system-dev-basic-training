@@ -1,5 +1,16 @@
 public class Exercise14 {
   public static void main(String[] args) {
-    // TODO: ここにコードを書きます
+    for(int i = 1; i <= 100; i++){
+      if(i % 15 == 0){
+        // 15（3×5）の判定を最初に行うのが重要
+        System.out.println("FizzBuzz");
+      }else if(i % 3 == 0){
+        System.out.println("Fizz");
+      }else if(i % 5 == 0){
+        System.out.println("Buzz");
+      }else{
+        System.out.println(i);
+      }
+    }
   }
 }

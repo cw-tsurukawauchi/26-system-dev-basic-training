@@ -6,8 +6,16 @@ public class Exercise13 {
 
     System.out.print("西暦年を入力してください（例：2024）：");
     int year = scanner.nextInt();
-    // TODO: ここにコードを書きます
-
+    if(year % 400 == 0){
+      System.out.println(year + "年はうるう年です");
+    }else if(year % 100 == 0){
+      System.out.println(year + "年は平年です");
+    }else if(year % 4 == 0){
+      System.out.println(year + "年はうるう年です");
+    }else{
+      System.out.println(year + "年は平年です");
+    }
+    
     scanner.close();
   }
 }
